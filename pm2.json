@@ -1,0 +1,8 @@
+{
+  "apps": [
+    {
+      "name": "backeng-bongcare",
+      "script": "npm start"
+    }
+  ]
+}
